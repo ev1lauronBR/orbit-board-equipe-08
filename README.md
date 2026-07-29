@@ -6,9 +6,9 @@ Painel didático de gestão de projetos, tarefas e equipe — aplicação full s
 
 > Preencher com o nome de cada integrante da equipe.
 
-- Integrante 1
-- Integrante 2
-- Integrante 3
+- Thiago Serra Andrade Leite
+- Thalia Rodrigues Pinto
+- Pamela do Nascimento Bernardo
 
 ## Objetivo didático
 
